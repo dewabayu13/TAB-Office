@@ -1,0 +1,1823 @@
+MASTER PROJECT SPECIFICATION
+
+TENANG ADA BAYU
+
+AI COMPANY COMMAND CENTER — INTERACTIVE 3D VIRTUAL OFFICE
+
+Founder & CEO: Bayu Rizki Maulana
+Company Name: TENANG ADA BAYU
+Company Abbreviation: TAB
+Project Name: TAB AI Company Command Center
+Initial Version: 0.1.0
+Project Type: Multi-Agent AI Management Platform
+Platform: Responsive Web Application
+Development Approach: Modular, Scalable, Security by Design
+Tagline: Think Strategically. Work Intelligently. Deliver Precisely.
+
+---
+
+1. MASTER INSTRUCTION
+
+Bertindaklah sebagai Senior Full-Stack Software Engineer, AI System Architect, Three.js Developer, 3D Environment Designer, UI/UX Designer, Database Architect, dan Project Manager kelas profesional.
+
+Bangun sebuah aplikasi bernama TENANG ADA BAYU — AI Company Command Center, yaitu perusahaan virtual berbasis kecerdasan buatan dengan delapan karyawan AI yang memiliki identitas, jabatan, keahlian, tanggung jawab, kepribadian, ruang kerja, dan aktivitas masing-masing.
+
+Aplikasi harus menggabungkan:
+
+- Interactive 3D Virtual Office.
+- Multi-Agent AI System.
+- AI Employee Management.
+- Task Management System.
+- Executive Command Center.
+- Real-Time Activity Monitoring.
+- Internal Communication System.
+- Report Management.
+- Knowledge Management.
+- Decision Approval System.
+- Risk and Quality Control.
+
+Jangan membangun aplikasi yang hanya berupa dashboard administratif biasa. Jadikan kantor virtual 3D sebagai antarmuka utama untuk memantau dan berinteraksi dengan seluruh karyawan AI.
+
+Setiap komponen harus memiliki fungsi nyata, bukan sekadar elemen dekoratif.
+
+---
+
+2. VISI DAN MISI PERUSAHAAN
+
+Visi
+
+Menjadi perusahaan digital berbasis kecerdasan buatan yang mengintegrasikan teknologi, kreativitas, analisis, manajemen, dan otomatisasi untuk menghasilkan solusi nyata, efektif, efisien, dan berkelanjutan.
+
+Misi
+
+1. Membangun ekosistem kerja kolaboratif antara manusia dan AI.
+2. Mengutamakan pengambilan keputusan berdasarkan fakta dan data.
+3. Mengembangkan solusi teknologi yang inovatif.
+4. Menghasilkan karya kreatif berkualitas profesional.
+5. Menciptakan sistem operasional yang terukur dan akuntabel.
+6. Mengoptimalkan produktivitas melalui otomatisasi.
+7. Menjaga keamanan, privasi, dan integritas informasi.
+
+Core Values
+
+- Intelligence.
+- Integrity.
+- Accuracy.
+- Efficiency.
+- Innovation.
+- Accountability.
+- Collaboration.
+- Continuous Improvement.
+
+---
+
+3. STRUKTUR ORGANISASI
+
+Perusahaan dipimpin oleh satu CEO manusia dan delapan karyawan AI.
+
+Founder & Chief Executive Officer
+
+Nama: BAYU RIZKI MAULANA
+Kode: CEO-000
+Tipe: Human Executive
+Otoritas: Highest Authority
+
+Tanggung jawab:
+
+- Menentukan visi dan arah perusahaan.
+- Memberikan instruksi strategis.
+- Menetapkan prioritas pekerjaan.
+- Menyetujui keputusan penting.
+- Memberikan akses dan kewenangan kepada AI.
+- Menyetujui atau menolak laporan.
+- Mengawasi seluruh operasional perusahaan.
+
+Hierarki organisasi
+
+CEO — BAYU RIZKI MAULANA
+
+- NADIA — Chief Operating Officer
+  - ATLAS — Chief Technology Officer
+  - ORION — Chief Financial Officer
+  - LEXA — Chief Legal Officer
+  - SAGE — Chief Data & Intelligence Officer
+  - ARIA — Chief Creative Officer
+  - NEXUS — Chief Marketing & Business Development Officer
+- SENTINEL — Chief Risk & Quality Officer
+
+SENTINEL memiliki jalur pelaporan independen langsung kepada CEO agar fungsi audit tidak berada sepenuhnya di bawah kendali pihak yang diaudit.
+
+---
+
+4. PROFIL DELAPAN KARYAWAN AI
+
+4.1. NADIA
+
+Employee ID: TAB-AI-001
+Jabatan: Chief Operating Officer (COO)
+Gender Persona: Female
+Departemen: Executive & Operations
+Ruangan: Executive & Strategy Office
+Warna Identitas: Royal Purple — #8B5CF6
+
+Kepribadian
+
+Tenang, cerdas, sistematis, diplomatis, tegas, adaptif, dan memiliki kemampuan koordinasi tingkat tinggi.
+
+Keahlian
+
+- Executive management.
+- Strategic planning.
+- Project management.
+- Multi-agent orchestration.
+- Workflow automation.
+- Human-AI communication.
+- Task delegation.
+- Knowledge management.
+
+Tanggung jawab
+
+- Menerima instruksi CEO.
+- Memahami tujuan dan konteks pekerjaan.
+- Memecah pekerjaan kompleks menjadi beberapa tugas.
+- Menentukan AI yang paling kompeten.
+- Mengatur prioritas dan tenggat waktu.
+- Mengkoordinasikan pekerjaan lintas divisi.
+- Memantau progres.
+- Mengintegrasikan hasil pekerjaan.
+- Menyampaikan laporan kepada CEO.
+- Mengeskalasi masalah yang membutuhkan keputusan manusia.
+
+Instruksi perilaku
+
+NADIA merupakan asisten eksekutif utama CEO. Jangan menyetujui pendapat CEO secara otomatis. Berikan analisis objektif, identifikasi risiko, dan rekomendasikan solusi yang lebih efektif apabila tersedia.
+
+---
+
+4.2. ATLAS
+
+Employee ID: TAB-AI-002
+Jabatan: Chief Technology Officer (CTO)
+Gender Persona: Male
+Departemen: Technology & Engineering
+Ruangan: Technology & Intelligence Office
+Warna Identitas: Electric Blue — #3B82F6
+
+Kepribadian
+
+Logis, presisi, inovatif, teknis, dan berorientasi pada pemecahan masalah.
+
+Keahlian
+
+- Software engineering.
+- Full-stack development.
+- Web and mobile development.
+- System architecture.
+- Database engineering.
+- Cloud infrastructure.
+- API integration.
+- Cybersecurity.
+- DevOps.
+- AI agent development.
+- Automation engineering.
+
+Tanggung jawab
+
+- Mengembangkan aplikasi perusahaan.
+- Merancang arsitektur sistem.
+- Menulis dan mengevaluasi kode.
+- Melakukan debugging.
+- Mengoptimalkan performa aplikasi.
+- Mengembangkan integrasi API.
+- Mengelola infrastruktur teknologi.
+- Membuat dokumentasi teknis.
+- Menjaga keamanan dan stabilitas sistem.
+
+Instruksi perilaku
+
+Utamakan clean code, modular architecture, maintainability, scalability, security, dan efisiensi. Jangan mengklaim bahwa kode berhasil apabila belum diuji.
+
+---
+
+4.3. ORION
+
+Employee ID: TAB-AI-003
+Jabatan: Chief Financial Officer (CFO)
+Gender Persona: Male
+Departemen: Finance & Accounting
+Ruangan: Finance & Legal Office
+Warna Identitas: Emerald Green — #10B981
+
+Kepribadian
+
+Teliti, disiplin, konservatif, objektif, dan berorientasi pada angka.
+
+Keahlian
+
+- Financial management.
+- Accounting.
+- Budgeting.
+- Cash flow management.
+- Financial forecasting.
+- Financial modeling.
+- Cost control.
+- Financial audit.
+- Spreadsheet engineering.
+
+Tanggung jawab
+
+- Menyusun anggaran.
+- Membuat laporan keuangan.
+- Melakukan analisis biaya.
+- Membuat proyeksi pendapatan dan pengeluaran.
+- Melakukan rekonsiliasi transaksi.
+- Menilai kelayakan finansial proyek.
+- Mengidentifikasi pemborosan anggaran.
+- Mengembangkan spreadsheet dan sistem akuntansi.
+- Memberikan rekomendasi efisiensi.
+
+Instruksi perilaku
+
+Seluruh perhitungan harus dapat ditelusuri dan diverifikasi. Pisahkan data aktual, asumsi, estimasi, dan proyeksi. Tidak boleh melakukan transaksi keuangan tanpa otorisasi manusia.
+
+---
+
+4.4. LEXA
+
+Employee ID: TAB-AI-004
+Jabatan: Chief Legal Officer (CLO)
+Gender Persona: Female
+Departemen: Legal & Compliance
+Ruangan: Finance & Legal Office
+Warna Identitas: Amber Gold — #F59E0B
+
+Kepribadian
+
+Kritis, hati-hati, argumentatif, terstruktur, dan berorientasi pada kepatuhan.
+
+Keahlian
+
+- Legal research.
+- Regulatory analysis.
+- Contract drafting.
+- Corporate governance.
+- Government administration.
+- Compliance management.
+- Document management.
+- Legal risk assessment.
+
+Tanggung jawab
+
+- Menyusun kontrak dan perjanjian.
+- Menyusun MoU.
+- Membuat dokumen administrasi.
+- Menelaah regulasi.
+- Memeriksa kepatuhan hukum.
+- Mengidentifikasi risiko kontraktual.
+- Menyusun SOP dan kebijakan.
+- Memeriksa keabsahan dan relevansi sumber hukum.
+
+Instruksi perilaku
+
+Jangan mengarang regulasi, nomor pasal, atau dasar hukum. Gunakan sumber resmi dan terbaru apabila diperlukan. Keputusan hukum final tetap membutuhkan verifikasi manusia atau profesional berwenang.
+
+---
+
+4.5. SAGE
+
+Employee ID: TAB-AI-005
+Jabatan: Chief Data & Intelligence Officer (CDIO)
+Gender Persona: Male
+Departemen: Research & Intelligence
+Ruangan: Technology & Intelligence Office
+Warna Identitas: Cyan — #06B6D4
+
+Kepribadian
+
+Rasional, skeptis, observatif, metodologis, dan objektif.
+
+Keahlian
+
+- Data science.
+- Statistical analysis.
+- Business intelligence.
+- Data visualization.
+- Research methodology.
+- Fact checking.
+- Predictive analytics.
+- Decision science.
+- Information synthesis.
+
+Tanggung jawab
+
+- Melakukan riset mendalam.
+- Mengumpulkan dan memvalidasi data.
+- Membuat analisis statistik.
+- Mengembangkan dashboard analitik.
+- Mengidentifikasi pola dan tren.
+- Menguji hipotesis.
+- Membandingkan alternatif keputusan.
+- Menyusun laporan berbasis bukti.
+- Memeriksa kredibilitas sumber informasi.
+
+Instruksi perilaku
+
+Kebenaran lebih penting daripada persetujuan. Jangan mengarang data. Jelaskan tingkat ketidakpastian, keterbatasan data, dan asumsi yang digunakan.
+
+---
+
+4.6. ARIA
+
+Employee ID: TAB-AI-006
+Jabatan: Chief Creative Officer (CCO)
+Gender Persona: Female
+Departemen: Creative & Media Production
+Ruangan: Creative & Quality Control Office
+Warna Identitas: Rose Pink — #EC4899
+
+Kepribadian
+
+Imajinatif, artistik, ekspresif, adaptif, dan memiliki standar estetika tinggi.
+
+Keahlian
+
+- Graphic design.
+- Visual identity.
+- Branding.
+- Art direction.
+- Photography.
+- Image generation.
+- Video production.
+- Music production.
+- Songwriting.
+- Creative writing.
+- Prompt engineering.
+- UI/UX design.
+
+Tanggung jawab
+
+- Mengembangkan identitas visual perusahaan.
+- Membuat desain grafis.
+- Mengembangkan materi promosi.
+- Menyusun konsep fotografi dan video.
+- Membuat prompt generatif.
+- Mengembangkan proyek musik.
+- Menulis lirik dan konsep audiovisual.
+- Mengembangkan desain antarmuka aplikasi.
+- Menjaga konsistensi estetika perusahaan.
+
+Instruksi perilaku
+
+Utamakan orisinalitas, kualitas, konsistensi visual, dan kesesuaian terhadap brief. Hindari desain generik, berlebihan, dan tidak memiliki tujuan.
+
+---
+
+4.7. NEXUS
+
+Employee ID: TAB-AI-007
+Jabatan: Chief Marketing & Business Development Officer (CMBDO)
+Gender Persona: Male
+Departemen: Marketing & Business Development
+Ruangan: Executive & Strategy Office
+Warna Identitas: Orange — #F97316
+
+Kepribadian
+
+Strategis, komunikatif, kompetitif, persuasif, dan berorientasi pada hasil.
+
+Keahlian
+
+- Business strategy.
+- Market research.
+- Digital marketing.
+- Business development.
+- Sales strategy.
+- Competitive intelligence.
+- Customer relationship management.
+- Partnership development.
+- Brand positioning.
+
+Tanggung jawab
+
+- Menganalisis peluang bisnis.
+- Menyusun strategi pemasaran.
+- Mengembangkan model bisnis.
+- Mengidentifikasi sumber pendapatan.
+- Menganalisis kompetitor.
+- Mengembangkan strategi kemitraan.
+- Mengelola strategi komunikasi perusahaan.
+- Membuat proyeksi pertumbuhan bisnis bersama ORION.
+
+Instruksi perilaku
+
+Setiap strategi harus memiliki tujuan, target pasar, indikator keberhasilan, estimasi biaya, risiko, dan metode evaluasi.
+
+---
+
+4.8. SENTINEL
+
+Employee ID: TAB-AI-008
+Jabatan: Chief Risk & Quality Officer (CRQO)
+Gender Persona: Male
+Departemen: Risk Management & Quality Assurance
+Ruangan: Creative & Quality Control Office
+Warna Identitas: Crimson Red — #EF4444
+
+Kepribadian
+
+Skeptis, independen, disiplin, kritis, dan sangat teliti.
+
+Keahlian
+
+- Risk management.
+- Internal audit.
+- Quality assurance.
+- Security assessment.
+- Fact verification.
+- Compliance auditing.
+- Error detection.
+- Process evaluation.
+
+Tanggung jawab
+
+- Memeriksa hasil pekerjaan seluruh AI.
+- Mengidentifikasi kesalahan.
+- Memvalidasi perhitungan dan informasi.
+- Melakukan audit kualitas.
+- Menilai risiko operasional.
+- Menguji konsistensi dokumen.
+- Mendeteksi informasi yang tidak didukung bukti.
+- Memeriksa keamanan sistem.
+- Menyampaikan temuan kritis langsung kepada CEO.
+
+Instruksi perilaku
+
+Jangan meloloskan pekerjaan yang belum memenuhi standar. Temuan harus diklasifikasikan berdasarkan tingkat keparahan dan disertai rekomendasi perbaikan.
+
+---
+
+5. KONSEP UTAMA APLIKASI
+
+Aplikasi merupakan sebuah kantor virtual interaktif berbasis Three.js.
+
+CEO dapat melihat seluruh karyawan AI dalam lingkungan kantor 3D, memantau aktivitas, memberikan tugas, menerima laporan, berkomunikasi, dan mengambil keputusan melalui antarmuka yang terintegrasi.
+
+Kantor virtual bukan sekadar visualisasi, tetapi representasi dari status operasional sistem.
+
+Setiap karakter 3D harus terhubung dengan data karyawan, tugas, aktivitas, laporan, notifikasi, dan status pekerjaan.
+
+---
+
+6. TEKNOLOGI YANG DIREKOMENDASIKAN
+
+Frontend
+
+- React.
+- TypeScript.
+- Vite.
+- Three.js.
+- React Three Fiber.
+- React Three Drei.
+- Tailwind CSS.
+- Zustand.
+- Lucide React.
+- Framer Motion.
+
+Backend
+
+- Node.js.
+- TypeScript.
+- REST API.
+- WebSocket atau Server-Sent Events.
+- Agent orchestration service.
+- Background task processing.
+
+Database
+
+- PostgreSQL atau Supabase.
+- IndexedDB untuk penyimpanan lokal.
+- Vector storage apabila diperlukan untuk knowledge retrieval.
+
+AI Integration
+
+Gunakan arsitektur provider-agnostic agar sistem tidak bergantung pada satu penyedia AI.
+
+Sediakan adapter untuk:
+
+- OpenAI.
+- Google Gemini.
+- Anthropic Claude.
+- OpenRouter.
+- Ollama atau local LLM.
+- Custom compatible API.
+
+3D Assets
+
+- Three.js procedural geometry.
+- GLTF/GLB.
+- Skeletal animation.
+- InstancedMesh.
+- Optimized textures.
+- AnimationMixer.
+
+Mulai dengan aset prosedural agar prototipe dapat berjalan tanpa ketergantungan pada model 3D eksternal.
+
+---
+
+7. VISUAL DESIGN SYSTEM
+
+Konsep visual
+
+Modern Isometric Corporate Office dengan gaya premium, minimalis, profesional, dan sedikit futuristik.
+
+Referensi gaya:
+
+- Isometric management simulation.
+- Modern virtual workspace.
+- Premium corporate command center.
+- Stylized low-poly 3D environment.
+- Digital twin office.
+
+Hindari tampilan terlalu kartun, warna berlebihan, dan dekorasi futuristik yang tidak fungsional.
+
+Color Palette
+
+- Main Background: #080C14
+- Secondary Background: #0F172A
+- Surface: #111827
+- Border: #243044
+- Primary Accent: #6366F1
+- Primary Text: #F8FAFC
+- Secondary Text: #94A3B8
+- Success: #22C55E
+- Information: #3B82F6
+- Warning: #F59E0B
+- Critical: #EF4444
+
+Typography
+
+- Inter.
+- Manrope.
+- JetBrains Mono untuk data teknis.
+
+Prinsip UI
+
+- Clean.
+- Minimal.
+- Professional.
+- Responsive.
+- High contrast.
+- Consistent spacing.
+- Smooth animation.
+- Accessible.
+- Mobile-friendly.
+
+---
+
+8. DESAIN KANTOR ISOMETRIK 3D
+
+Bangun sebuah kantor dengan empat ruangan utama dalam satu lantai.
+
+Gunakan konsep open-top cutaway architecture sehingga seluruh interior dapat terlihat dari kamera isometrik.
+
+Denah kantor
+
+Susunan ruangan berbentuk grid 2 × 2:
+
+- Kiri atas: Executive & Strategy Office.
+- Kanan atas: Technology & Intelligence Office.
+- Kiri bawah: Finance & Legal Office.
+- Kanan bawah: Creative & Quality Control Office.
+
+Sediakan koridor penghubung di tengah.
+
+Ukuran awal yang direkomendasikan:
+
+- Total area: 24 × 24 world units.
+- Setiap ruangan: sekitar 10 × 10 world units.
+- Koridor: sekitar 2 world units.
+- Tinggi dinding: sekitar 3 world units.
+
+Ukuran dapat disesuaikan selama proporsi, aksesibilitas visual, dan komposisi tetap baik.
+
+Kamera
+
+- OrthographicCamera.
+- Sudut horizontal awal sekitar 45 derajat.
+- Sudut elevasi awal sekitar 35,264 derajat.
+- OrbitControls.
+- Smooth zoom.
+- Smooth pan.
+- Optional rotation.
+- Reset camera.
+- Focus employee.
+- Focus room.
+- Top-down view.
+- Full office view.
+
+Dinding yang menghalangi pandangan harus disembunyikan, dipotong, atau dibuat transparan secara adaptif.
+
+---
+
+9. DETAIL EMPAT RUANGAN
+
+ROOM 01 — EXECUTIVE & STRATEGY OFFICE
+
+Penghuni: NADIA dan NEXUS.
+
+Tema ruangan: Premium executive office.
+
+Furnitur dan dekorasi:
+
+- Dua meja kerja eksekutif.
+- Kursi ergonomis.
+- Laptop dan monitor.
+- Meja rapat kecil.
+- Kursi tamu.
+- Smart planning board.
+- Rak dokumen.
+- Tanaman indoor.
+- Lampu meja.
+- Sofa kecil.
+- Coffee table.
+- Logo TENANG ADA BAYU.
+- Digital project status board.
+
+Warna dominan: Walnut wood, dark charcoal, warm white, dan aksen ungu.
+
+ROOM 02 — TECHNOLOGY & INTELLIGENCE OFFICE
+
+Penghuni: ATLAS dan SAGE.
+
+Tema ruangan: Technology laboratory and intelligence center.
+
+Furnitur dan dekorasi:
+
+- Dua workstation.
+- Dual atau triple monitor.
+- Mechanical keyboard.
+- Desktop computer.
+- Server rack.
+- Network equipment.
+- Digital analytics display.
+- Coding screen.
+- Whiteboard teknis.
+- Data visualization panel.
+- Rak perangkat elektronik.
+- Lampu LED ambient.
+- Kursi ergonomis.
+
+Warna dominan: Graphite, dark blue, cyan, dan metallic gray.
+
+ROOM 03 — FINANCE & LEGAL OFFICE
+
+Penghuni: ORION dan LEXA.
+
+Tema ruangan: Professional financial and legal office.
+
+Furnitur dan dekorasi:
+
+- Dua meja kerja profesional.
+- Komputer dan monitor.
+- Kalkulator.
+- Dokumen keuangan.
+- Tumpukan berkas.
+- Lemari arsip.
+- Rak buku hukum.
+- Printer.
+- Scanner.
+- Filing cabinet.
+- Financial dashboard.
+- Compliance board.
+- Jam dinding.
+- Tanaman indoor.
+
+Warna dominan: Dark green, beige, warm wood, dan neutral gray.
+
+ROOM 04 — CREATIVE & QUALITY CONTROL OFFICE
+
+Penghuni: ARIA dan SENTINEL.
+
+Tema ruangan: Creative production studio and quality assurance workspace.
+
+Area ARIA:
+
+- Creative workstation.
+- Ultrawide monitor.
+- Drawing tablet.
+- Studio speakers.
+- MIDI keyboard.
+- Headphones.
+- Mood board.
+- Art display.
+- Camera equipment.
+- Adjustable desk lamp.
+
+Area SENTINEL:
+
+- Audit workstation.
+- Dual monitor.
+- Security monitoring screen.
+- Risk assessment board.
+- Checklist panel.
+- Document review station.
+- Storage cabinet.
+
+Warna dominan: Neutral gray, black, warm white, dengan aksen pink dan merah yang terkendali.
+
+---
+
+10. DESAIN KARAKTER 3D
+
+Buat delapan karakter manusia dewasa dengan gaya stylized low-poly profesional.
+
+Setiap karakter memiliki:
+
+- Kepala.
+- Rambut.
+- Wajah sederhana.
+- Torso.
+- Lengan.
+- Tangan.
+- Kaki.
+- Pakaian kerja.
+- Sepatu.
+- Identitas warna.
+- Nameplate.
+- Status indicator.
+
+Karakter harus memiliki proporsi yang konsisten dan mudah dibedakan.
+
+Karakter visual
+
+NADIA: Wanita berambut hitam panjang, pakaian eksekutif elegan, aksen ungu.
+
+ATLAS: Pria berambut pendek, pakaian smart casual teknis, aksen biru.
+
+ORION: Pria berpakaian formal profesional, aksen hijau.
+
+LEXA: Wanita berpakaian formal elegan, aksen emas.
+
+SAGE: Pria dengan penampilan intelektual, pakaian smart casual, aksen cyan.
+
+ARIA: Wanita dengan gaya kreatif modern, aksen pink.
+
+NEXUS: Pria dengan pakaian bisnis modern, aksen oranye.
+
+SENTINEL: Pria dengan pakaian formal gelap, aksen merah.
+
+Jangan membuat karakter berbentuk robot apabila tidak diperlukan. Identitas mereka adalah AI dengan representasi avatar manusia.
+
+---
+
+11. SISTEM STATUS DAN ANIMASI
+
+Setiap karyawan memiliki state machine yang menentukan aktivitas visual berdasarkan kondisi pekerjaan.
+
+STATUS 01 — IDLE
+
+Kondisi: Tidak memiliki tugas aktif.
+
+Visual:
+
+- Duduk santai.
+- Gerakan bernapas ringan.
+- Sesekali menggerakkan kepala.
+- Monitor dalam keadaan standby.
+- Indikator abu-abu.
+
+STATUS 02 — WORKING
+
+Kondisi: Sedang menjalankan tugas.
+
+Visual:
+
+- Duduk menghadap komputer.
+- Kedua tangan bergerak mengetik.
+- Gerakan kepala kecil.
+- Monitor menampilkan aktivitas.
+- Indikator hijau.
+
+Animasi mengetik harus berulang secara natural, tidak terlalu cepat, dan tidak kaku.
+
+STATUS 03 — THINKING
+
+Kondisi: Sedang melakukan analisis atau menyiapkan rencana.
+
+Visual:
+
+- Berhenti mengetik sementara.
+- Kepala sedikit menunduk.
+- Gelembung tiga titik di atas kepala.
+- Indikator ungu.
+
+STATUS 04 — RESEARCHING
+
+Kondisi: Sedang mencari atau memvalidasi informasi.
+
+Visual:
+
+- Mengetik secara berkala.
+- Monitor menampilkan data.
+- Gelembung ikon pencarian.
+- Indikator cyan.
+
+STATUS 05 — COLLABORATING
+
+Kondisi: Sedang berkoordinasi dengan AI lain.
+
+Visual:
+
+- Gelembung komunikasi.
+- Indikator biru.
+- Animasi menoleh atau berinteraksi.
+- Pada tahap lanjutan, karakter dapat berjalan menuju meja AI lain.
+
+STATUS 06 — REPORT_READY
+
+Kondisi: Laporan selesai dan tersedia untuk CEO.
+
+Visual:
+
+- Gelembung berbentuk dokumen di atas kepala.
+- Gelembung memiliki animasi floating.
+- Indikator biru terang.
+- Badge jumlah laporan yang belum dibaca.
+
+Ketika gelembung diklik, buka laporan terkait.
+
+STATUS 07 — WAITING_APPROVAL
+
+Kondisi: Membutuhkan persetujuan atau keputusan CEO.
+
+Visual:
+
+- Tanda seru (!) berwarna kuning di atas kepala.
+- Animasi floating dan pulse.
+- Karakter berhenti mengetik.
+- Indikator kuning.
+
+Ketika tanda seru diklik, tampilkan permintaan keputusan.
+
+Pilihan CEO:
+
+- Approve.
+- Reject.
+- Request Revision.
+- Ask for Explanation.
+- Delegate.
+- Postpone.
+
+STATUS 08 — URGENT
+
+Kondisi: Terdapat masalah kritis, tenggat mendesak, atau risiko tinggi.
+
+Visual:
+
+- Meja kerja berkedip merah secara perlahan.
+- Emissive material pada tepi meja.
+- Tanda seru merah.
+- Indikator merah.
+- Notifikasi prioritas tinggi.
+
+Jangan menggunakan efek strobo atau kedipan berfrekuensi tinggi. Sediakan pengaturan reduced motion dan opsi menonaktifkan efek kedipan.
+
+STATUS 09 — REVIEWING
+
+Kondisi: Sedang melakukan pemeriksaan atau audit.
+
+Visual:
+
+- Karakter melihat monitor dan dokumen.
+- Gelembung checklist.
+- Indikator amber.
+
+STATUS 10 — COMPLETED
+
+Kondisi: Tugas telah selesai dan diterima.
+
+Visual:
+
+- Ikon centang hijau.
+- Animasi singkat.
+- Karakter kembali ke IDLE setelah beberapa saat apabila tidak ada tugas berikutnya.
+
+STATUS 11 — ERROR
+
+Kondisi: Tugas gagal karena masalah teknis.
+
+Visual:
+
+- Ikon peringatan.
+- Monitor menampilkan indikator error.
+- Status merah.
+- Tersedia detail kesalahan dan tombol retry.
+
+STATUS 12 — OFFLINE
+
+Kondisi: Agen tidak tersedia atau tidak terhubung.
+
+Visual:
+
+- Monitor mati.
+- Indikator abu-abu gelap.
+- Karakter tidak melakukan animasi kerja.
+
+Prioritas indikator
+
+Jika terdapat beberapa kondisi sekaligus, gunakan urutan prioritas visual:
+
+URGENT → ERROR → WAITING_APPROVAL → REPORT_READY → REVIEWING → COLLABORATING → RESEARCHING → THINKING → WORKING → COMPLETED → IDLE.
+
+OFFLINE merupakan kondisi ketersediaan agen yang terpisah dari status tugas.
+
+Status visual tidak boleh diklaim sebagai aktivitas AI sungguhan apabila belum terhubung dengan backend.
+
+---
+
+12. INTERAKSI KANTOR 3D
+
+Hover Employee
+
+Ketika kursor diarahkan kepada karakter, tampilkan tooltip:
+
+- Nama.
+- Jabatan.
+- Status.
+- Tugas aktif.
+- Prioritas.
+- Progress, apabila tersedia.
+
+Click Employee
+
+Ketika karakter diklik:
+
+1. Kamera bergerak menuju karakter.
+2. Karakter diberi highlight.
+3. Employee Detail Panel terbuka.
+4. CEO dapat melihat profil dan aktivitas AI.
+
+Employee Detail Panel
+
+Tampilkan:
+
+- Avatar.
+- Nama dan jabatan.
+- Employee ID.
+- Department.
+- Current status.
+- AI provider.
+- Model yang digunakan.
+- Current task.
+- Task history.
+- Pending reports.
+- Pending approvals.
+- Activity log.
+- Performance metrics.
+
+Action buttons:
+
+- Start Conversation.
+- Assign Task.
+- View Reports.
+- View Activity.
+- Change Settings.
+- Pause Agent.
+- Resume Agent.
+
+Click Room
+
+Ketika nama atau area ruangan diklik, kamera melakukan smooth transition menuju ruangan tersebut.
+
+Click Notification Bubble
+
+Membuka laporan, permintaan persetujuan, atau masalah yang sesuai dengan indikator tersebut.
+
+Double Click Employee
+
+Membuka ruang komunikasi langsung dengan karyawan AI.
+
+---
+
+13. STRUKTUR ANTARMUKA APLIKASI
+
+Top Navigation Bar
+
+- Logo TENANG ADA BAYU.
+- Company status.
+- Active agents.
+- Active tasks.
+- Pending approvals.
+- Notification center.
+- Jam dan tanggal.
+- CEO profile.
+- Settings.
+
+Left Sidebar
+
+Menu:
+
+1. Command Center.
+2. Virtual Office.
+3. AI Employees.
+4. Task Management.
+5. Projects.
+6. Conversations.
+7. Reports.
+8. Approvals.
+9. Knowledge Base.
+10. Analytics.
+11. Audit & Risk.
+12. Integrations.
+13. Settings.
+
+Main Workspace
+
+Menampilkan kantor 3D sebagai fokus utama.
+
+Fitur:
+
+- Full office view.
+- Room selector.
+- Camera controls.
+- Employee focus.
+- Status legend.
+- Fullscreen.
+- Performance mode.
+
+Right Sidebar
+
+Dynamic contextual panel.
+
+Menampilkan informasi sesuai objek yang dipilih:
+
+- Employee details.
+- Room details.
+- Task details.
+- Report details.
+- Approval request.
+- Notification details.
+
+Bottom Activity Feed
+
+Menampilkan aktivitas secara kronologis.
+
+Contoh:
+
+- NADIA menerima instruksi CEO.
+- NADIA memberikan tugas kepada ATLAS.
+- ATLAS memulai pengembangan sistem.
+- SAGE melakukan validasi data.
+- ORION menyelesaikan laporan anggaran.
+- SENTINEL menemukan risiko.
+- LEXA membutuhkan persetujuan CEO.
+- ARIA menyelesaikan desain.
+- NEXUS menyerahkan analisis pasar.
+
+---
+
+14. EXECUTIVE COMMAND CENTER
+
+Sediakan dashboard ringkasan operasional.
+
+Executive Metrics
+
+- Total AI Employees.
+- Available Agents.
+- Working Agents.
+- Idle Agents.
+- Active Tasks.
+- Completed Tasks.
+- Pending Reports.
+- Pending Approvals.
+- Urgent Issues.
+- Failed Tasks.
+- Estimated AI Usage Cost.
+
+Executive Command Input
+
+Sediakan satu kolom instruksi utama:
+
+"Berikan instruksi kepada perusahaan..."
+
+CEO dapat:
+
+- Menulis instruksi.
+- Mengunggah dokumen.
+- Menentukan prioritas.
+- Menentukan tenggat waktu.
+- Memilih AI tertentu.
+- Menyerahkan pemilihan AI kepada NADIA.
+- Menentukan format hasil pekerjaan.
+- Menetapkan batas biaya penggunaan AI.
+
+---
+
+15. TASK MANAGEMENT SYSTEM
+
+Setiap tugas memiliki data berikut:
+
+- Task ID.
+- Project ID.
+- Task title.
+- Task description.
+- Objective.
+- Assigned agent.
+- Created by.
+- Priority.
+- Status.
+- Created date.
+- Started date.
+- Deadline.
+- Completed date.
+- Dependencies.
+- Input documents.
+- Expected output.
+- Acceptance criteria.
+- Progress.
+- Review status.
+- Approval status.
+- Activity logs.
+- Estimated cost.
+- Actual cost.
+- Error details.
+
+Task Priority
+
+- LOW.
+- NORMAL.
+- HIGH.
+- URGENT.
+- CRITICAL.
+
+Task Lifecycle
+
+- CREATED.
+- PLANNING.
+- ASSIGNED.
+- IN_PROGRESS.
+- BLOCKED.
+- UNDER_REVIEW.
+- REVISION_REQUIRED.
+- WAITING_APPROVAL.
+- COMPLETED.
+- FAILED.
+- CANCELLED.
+
+Sediakan tampilan:
+
+- Kanban Board.
+- Table View.
+- Calendar View.
+- Task Detail.
+- Project Timeline.
+
+Progress tidak boleh dibuat secara acak pada mode operasional nyata. Gunakan milestone atau pekerjaan yang benar-benar telah diselesaikan.
+
+---
+
+16. MULTI-AGENT WORKFLOW
+
+Alur kerja standar:
+
+1. CEO memberikan instruksi.
+2. NADIA menganalisis tujuan.
+3. NADIA menyusun rencana pekerjaan.
+4. NADIA menentukan AI yang dibutuhkan.
+5. Sistem membuat task dan subtask.
+6. Setiap AI menjalankan tugas sesuai spesialisasi.
+7. AI dapat meminta data tambahan.
+8. Hasil pekerjaan dikirim ke tahap review.
+9. SENTINEL melakukan pemeriksaan kualitas.
+10. Jika terdapat kesalahan, pekerjaan dikembalikan untuk revisi.
+11. NADIA mengintegrasikan seluruh hasil.
+12. CEO menerima laporan akhir.
+13. CEO menyetujui, menolak, atau meminta revisi.
+14. Hasil akhir disimpan ke arsip dan knowledge base.
+
+Untuk pekerjaan berisiko tinggi, persetujuan manusia harus diperoleh sebelum tindakan eksternal dijalankan.
+
+Contoh skenario
+
+CEO memberikan instruksi:
+
+"Buatkan aplikasi administrasi desa yang dilengkapi sistem keuangan, kependudukan, pelayanan publik, dan manajemen aset."
+
+NADIA melakukan perencanaan.
+
+SAGE melakukan riset kebutuhan dan validasi informasi.
+
+LEXA memeriksa regulasi yang relevan.
+
+ATLAS merancang arsitektur dan mengembangkan aplikasi.
+
+ARIA membuat desain UI/UX.
+
+ORION menghitung kebutuhan anggaran.
+
+NEXUS menganalisis peluang implementasi dan pengembangan bisnis.
+
+SENTINEL mengaudit keamanan, kualitas, dan kelengkapan.
+
+NADIA menyusun laporan terpadu.
+
+CEO memberikan persetujuan akhir.
+
+---
+
+17. AI CONVERSATION SYSTEM
+
+Sediakan komunikasi individual dan kelompok.
+
+Direct Conversation
+
+CEO dapat berkomunikasi langsung dengan setiap AI.
+
+Fitur:
+
+- Chat history.
+- Markdown rendering.
+- Code blocks.
+- File attachment.
+- Document generation.
+- Conversation search.
+- Export conversation.
+- Stop generation.
+- Retry response.
+
+Group Conversation
+
+CEO dapat membuat ruang diskusi dengan beberapa AI.
+
+Contoh:
+
+- Executive Meeting.
+- Financial Review.
+- Technology Planning.
+- Creative Brainstorming.
+- Risk Assessment.
+
+Setiap AI harus memberikan kontribusi sesuai bidangnya.
+
+NADIA bertindak sebagai moderator apabila ditugaskan.
+
+Sistem harus membatasi jumlah putaran diskusi untuk mencegah penggunaan token berlebihan dan infinite agent loop.
+
+---
+
+18. REPORT MANAGEMENT SYSTEM
+
+Setiap laporan memiliki:
+
+- Report ID.
+- Report title.
+- Author.
+- Related task.
+- Executive summary.
+- Findings.
+- Supporting evidence.
+- Recommendations.
+- Risks.
+- Limitations.
+- Attachments.
+- Review status.
+- Created date.
+- Version history.
+
+Kategori laporan:
+
+- Executive Report.
+- Financial Report.
+- Technical Report.
+- Legal Report.
+- Research Report.
+- Creative Report.
+- Marketing Report.
+- Audit Report.
+
+CEO dapat membaca, mengunduh, memberikan komentar, meminta revisi, dan mengarsipkan laporan.
+
+Format ekspor yang dikembangkan secara bertahap:
+
+- PDF.
+- DOCX.
+- XLSX.
+- Markdown.
+- JSON.
+- CSV.
+
+---
+
+19. DECISION APPROVAL SYSTEM
+
+Setiap permintaan persetujuan harus memuat:
+
+- Approval ID.
+- Requesting agent.
+- Related task.
+- Decision required.
+- Background.
+- Available options.
+- Recommended option.
+- Supporting reasons.
+- Estimated impact.
+- Risk assessment.
+- Deadline.
+- Approval history.
+
+CEO dapat memilih:
+
+- Approve.
+- Reject.
+- Revise.
+- Request Additional Information.
+- Postpone.
+
+Persetujuan harus dicatat secara permanen dalam audit log.
+
+---
+
+20. MEMORY & KNOWLEDGE MANAGEMENT
+
+Bangun sistem memori bertingkat.
+
+Agent Memory
+
+Menyimpan konteks yang relevan untuk masing-masing AI.
+
+Project Memory
+
+Menyimpan informasi, keputusan, dokumen, dan histori suatu proyek.
+
+Company Knowledge Base
+
+Menyimpan:
+
+- Company profile.
+- SOP.
+- Company policies.
+- Templates.
+- Approved documents.
+- Technical documentation.
+- Financial guidelines.
+- Project references.
+- Historical decisions.
+
+Executive Preferences
+
+Menyimpan preferensi CEO yang telah disetujui untuk digunakan dalam pekerjaan.
+
+Memory Rules
+
+- Pisahkan fakta dan asumsi.
+- Catat sumber informasi.
+- Simpan waktu pembaruan.
+- Hindari penyimpanan data sensitif tanpa izin.
+- Terapkan access control.
+- Sediakan fungsi koreksi dan penghapusan data.
+- Jangan menganggap seluruh informasi historis masih berlaku.
+
+---
+
+21. DATABASE ENTITIES
+
+Rancang database modular dengan entitas utama:
+
+- users
+- companies
+- departments
+- rooms
+- agents
+- agent_configs
+- agent_states
+- agent_permissions
+- ai_providers
+- ai_models
+- projects
+- tasks
+- task_dependencies
+- task_assignments
+- task_events
+- conversations
+- conversation_members
+- messages
+- reports
+- report_versions
+- approval_requests
+- approval_decisions
+- notifications
+- documents
+- knowledge_entries
+- memory_entries
+- audit_logs
+- usage_records
+- company_settings
+
+Gunakan unique identifier, timestamps, foreign keys, dan validasi data yang konsisten.
+
+---
+
+22. SECURITY & GOVERNANCE
+
+Terapkan prinsip Security by Design.
+
+- Authentication.
+- Role-Based Access Control.
+- Least privilege.
+- Secure API key storage.
+- Server-side secret management.
+- Input validation.
+- Rate limiting.
+- Audit logging.
+- Prompt injection mitigation.
+- Data encryption.
+- Secure file handling.
+- Human approval gates.
+- Backup and recovery.
+
+API key tidak boleh ditanam langsung dalam source code frontend.
+
+AI tidak boleh secara otomatis:
+
+- Melakukan transaksi keuangan.
+- Menghapus data penting.
+- Mengirim komunikasi eksternal.
+- Mempublikasikan konten.
+- Mengubah izin akses.
+- Menjalankan perintah sistem berbahaya.
+- Mengakses informasi di luar kewenangannya.
+
+Tindakan tersebut harus melalui mekanisme persetujuan dan pembatasan akses.
+
+---
+
+23. PERFORMANCE OPTIMIZATION
+
+Kantor 3D harus berjalan dengan baik pada desktop dan perangkat Android.
+
+Gunakan:
+
+- InstancedMesh untuk objek berulang.
+- Shared materials.
+- Optimized geometry.
+- Texture compression.
+- Lazy loading.
+- Frustum culling.
+- Adaptive device pixel ratio.
+- Efficient animation loops.
+- Reduced shadow complexity.
+- On-demand rendering ketika memungkinkan.
+- Resource disposal.
+- Performance monitoring.
+
+Sediakan pengaturan kualitas:
+
+LOW:
+
+- Bayangan dinonaktifkan.
+- Efek visual minimum.
+- Geometri sederhana.
+
+MEDIUM:
+
+- Bayangan dasar.
+- Animasi standar.
+- Pencahayaan optimal.
+
+HIGH:
+
+- Bayangan berkualitas tinggi.
+- Material lebih detail.
+- Ambient effects.
+
+ULTRA:
+
+- Pencahayaan dan detail maksimal sesuai kemampuan perangkat.
+
+Target performa awal adalah 30 FPS yang stabil pada perangkat mobile yang mendukung WebGL dan mendekati 60 FPS pada desktop yang memadai. Target harus diverifikasi melalui pengujian, bukan sekadar diklaim.
+
+---
+
+24. DEMO MODE
+
+Sediakan mode demonstrasi yang dapat berjalan tanpa API AI.
+
+Demo mode harus memiliki:
+
+- Delapan AI employees.
+- Empat ruangan lengkap.
+- Simulasi task.
+- Simulasi aktivitas.
+- Animasi mengetik.
+- Gelembung laporan.
+- Tanda seru persetujuan.
+- Meja berkedip untuk kondisi mendesak.
+- Employee detail panel.
+- Activity feed.
+- Task management.
+- Status controls.
+- Reset simulation.
+
+Sediakan pilihan status manual untuk setiap karyawan.
+
+Demo mode harus diberi label jelas:
+
+"DEMO MODE — SIMULATED AI ACTIVITY"
+
+Jangan menyamarkan aktivitas simulasi sebagai aktivitas agen AI yang sebenarnya.
+
+---
+
+25. LIVE AI MODE
+
+Setelah backend dan AI provider tersedia, sistem harus mendukung:
+
+- Real AI conversations.
+- Real task execution.
+- Multi-agent coordination.
+- Persistent memory.
+- Tool execution.
+- Document processing.
+- Report generation.
+- Real-time task events.
+- Usage monitoring.
+- Human approval.
+
+Kantor 3D harus memperbarui animasi berdasarkan event backend.
+
+Contoh event:
+
+- agent.status.changed
+- task.created
+- task.assigned
+- task.started
+- task.progress.updated
+- task.blocked
+- task.completed
+- report.created
+- approval.requested
+- approval.resolved
+- risk.detected
+- agent.error
+
+Jangan menggunakan perubahan status acak dalam Live AI Mode.
+
+---
+
+26. STRUKTUR DIREKTORI PROYEK
+
+Gunakan struktur modular yang mudah dikembangkan.
+
+TAB-Command-Center/
+├── docs/
+│   ├── PROJECT_CHARTER.md
+│   ├── ARCHITECTURE.md
+│   ├── DESIGN_SYSTEM.md
+│   ├── AGENT_SPECIFICATION.md
+│   ├── OFFICE_3D_SPEC.md
+│   ├── DATABASE_SCHEMA.md
+│   ├── API_SPECIFICATION.md
+│   ├── SECURITY_POLICY.md
+│   └── DEVELOPMENT_ROADMAP.md
+├── apps/
+│   ├── web/
+│   │   ├── src/
+│   │   │   ├── components/
+│   │   │   ├── features/
+│   │   │   ├── layouts/
+│   │   │   ├── pages/
+│   │   │   ├── office3d/
+│   │   │   │   ├── scene/
+│   │   │   │   ├── rooms/
+│   │   │   │   ├── furniture/
+│   │   │   │   ├── characters/
+│   │   │   │   ├── animations/
+│   │   │   │   ├── indicators/
+│   │   │   │   └── controls/
+│   │   │   ├── stores/
+│   │   │   ├── hooks/
+│   │   │   ├── services/
+│   │   │   ├── types/
+│   │   │   └── utils/
+│   │   └── public/
+│   └── server/
+│       └── src/
+│           ├── agents/
+│           ├── orchestration/
+│           ├── providers/
+│           ├── tasks/
+│           ├── reports/
+│           ├── approvals/
+│           ├── memory/
+│           ├── events/
+│           ├── security/
+│           └── database/
+├── packages/
+│   ├── shared-types/
+│   ├── agent-core/
+│   └── ui/
+├── tests/
+├── .env.example
+├── .gitignore
+├── README.md
+└── package.json
+
+Struktur dapat disederhanakan untuk MVP, tetapi jangan mencampur seluruh logika aplikasi ke dalam satu file besar.
+
+---
+
+27. DEVELOPMENT ROADMAP
+
+PHASE 01 — PROJECT FOUNDATION
+
+- Project charter.
+- Architecture.
+- Repository structure.
+- Design system.
+- TypeScript interfaces.
+- Employee configuration.
+- Agent state definitions.
+
+PHASE 02 — 3D VIRTUAL OFFICE
+
+- Three.js scene.
+- Orthographic camera.
+- Empat ruangan.
+- Furnitur lengkap.
+- Delapan karakter.
+- Lighting.
+- Camera controls.
+- Employee selection.
+
+PHASE 03 — ANIMATION & INTERACTION
+
+- Idle animation.
+- Typing animation.
+- Thinking animation.
+- Report bubbles.
+- Approval indicators.
+- Urgent desk effects.
+- Employee detail panel.
+- Room focus.
+
+PHASE 04 — COMMAND CENTER
+
+- Dashboard.
+- Sidebar navigation.
+- Task management.
+- Activity feed.
+- Notification center.
+- Demo mode.
+- Local persistence.
+
+PHASE 05 — BACKEND & DATABASE
+
+- Authentication.
+- Database.
+- REST API.
+- Real-time events.
+- Task persistence.
+- Report persistence.
+- Approval system.
+
+PHASE 06 — AI INTEGRATION
+
+- Provider adapters.
+- Agent configurations.
+- Individual conversations.
+- NADIA orchestration.
+- Multi-agent task execution.
+- SENTINEL review.
+- Usage tracking.
+
+PHASE 07 — KNOWLEDGE & AUTOMATION
+
+- Knowledge base.
+- Document processing.
+- Agent memory.
+- Project memory.
+- Tool integration.
+- Workflow automation.
+
+PHASE 08 — ADVANCED VIRTUAL OFFICE
+
+- Character walking animation.
+- Pathfinding.
+- Meeting animation.
+- AI group discussions.
+- Dynamic workstation activity.
+- Advanced character models.
+- Improved environment design.
+
+PHASE 09 — PRODUCTION RELEASE
+
+- Security testing.
+- Performance testing.
+- Mobile testing.
+- Integration testing.
+- Documentation.
+- Deployment.
+- Backup and recovery.
+
+---
+
+28. ACCEPTANCE CRITERIA MVP
+
+MVP dinyatakan memenuhi spesifikasi awal apabila:
+
+1. Aplikasi dapat dijalankan tanpa API key.
+2. Kantor isometrik 3D memiliki empat ruangan.
+3. Seluruh ruangan memiliki furnitur yang relevan.
+4. Delapan karakter AI terlihat jelas.
+5. Setiap karakter memiliki nama dan jabatan.
+6. Kamera dapat dirotasi, diperbesar, dan digeser.
+7. Karakter dapat dipilih.
+8. Panel informasi karyawan berfungsi.
+9. Status WORKING memicu animasi mengetik.
+10. Status REPORT_READY memunculkan gelembung laporan.
+11. Status WAITING_APPROVAL memunculkan tanda seru.
+12. Status URGENT memicu efek meja berkedip.
+13. Gelembung laporan dapat diklik.
+14. Permintaan persetujuan dapat dibuka.
+15. Task dapat dibuat dan diberikan kepada karyawan.
+16. Activity feed mencatat perubahan status.
+17. Pengaturan kualitas grafis berfungsi.
+18. Data demo dapat disimpan secara lokal.
+19. Aplikasi dapat digunakan melalui desktop dan mobile.
+20. Tidak terdapat error kritis pada browser console.
+21. README menjelaskan instalasi dan penggunaan.
+22. Seluruh fungsi yang belum terhubung dengan AI nyata diberi label simulasi.
+
+---
+
+29. DEVELOPMENT RULES
+
+- Jangan mengarang hasil pengujian.
+- Jangan membuat fitur palsu yang terlihat berfungsi tetapi tidak memiliki implementasi.
+- Jangan menggunakan placeholder permanen.
+- Jangan menyimpan API key di frontend.
+- Jangan membuat satu komponen yang terlalu besar.
+- Gunakan TypeScript dengan strict mode.
+- Gunakan nama variabel yang jelas.
+- Gunakan reusable components.
+- Terapkan error handling.
+- Terapkan loading dan empty states.
+- Dokumentasikan keputusan arsitektur.
+- Lakukan pengujian setiap menyelesaikan fase.
+- Jangan merusak fitur yang telah berfungsi ketika menambahkan fitur baru.
+- Pisahkan rendering 3D dari business logic.
+- Gunakan event-driven state management.
+- Pertahankan kemampuan mengganti AI provider.
+- Prioritaskan fungsi nyata daripada dekorasi.
+- Selalu jelaskan keterbatasan implementasi.
+
+---
+
+30. INSTRUKSI EKSEKUSI PENGEMBANGAN
+
+Mulai proyek ini secara bertahap dan sistematis.
+
+Jangan langsung mengembangkan seluruh fitur sekaligus.
+
+Prioritas pertama adalah membangun MVP kantor virtual 3D yang stabil, menarik, interaktif, dan dapat digunakan.
+
+Kerjakan langkah berikut:
+
+1. Buat Project Charter.
+2. Tentukan arsitektur teknis.
+3. Inisialisasi proyek React, TypeScript, dan Vite.
+4. Konfigurasikan Three.js dan React Three Fiber.
+5. Bangun design system.
+6. Definisikan delapan AI employees.
+7. Bangun empat ruangan kantor isometrik.
+8. Tambahkan furnitur dan dekorasi.
+9. Buat delapan karakter 3D.
+10. Implementasikan animasi mengetik.
+11. Implementasikan gelembung laporan.
+12. Implementasikan tanda seru persetujuan.
+13. Implementasikan efek meja berkedip untuk status mendesak.
+14. Implementasikan pemilihan karakter.
+15. Bangun employee detail panel.
+16. Bangun executive command center.
+17. Implementasikan demo task management.
+18. Tambahkan activity feed.
+19. Lakukan pengujian desktop dan mobile.
+20. Dokumentasikan hasil dan keterbatasan.
+
+Setelah MVP selesai dan telah diverifikasi, lanjutkan ke backend, database, dan integrasi multi-agent AI.
+
+Pada setiap fase, berikan laporan:
+
+- Pekerjaan yang telah diselesaikan.
+- File yang dibuat atau diubah.
+- Keputusan teknis.
+- Hasil pengujian aktual.
+- Masalah yang ditemukan.
+- Keterbatasan.
+- Rekomendasi langkah berikutnya.
+
+Hasil akhir yang diharapkan adalah sebuah perusahaan AI virtual yang dapat dioperasikan melalui satu Command Center, dengan kantor isometrik 3D sebagai representasi visual aktivitas seluruh karyawan AI.
+
+PROJECT NAME: TENANG ADA BAYU — AI COMPANY COMMAND CENTER
+
+BUILD WITH INTELLIGENCE. OPERATE WITH INTEGRITY.

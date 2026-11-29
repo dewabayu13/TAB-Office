@@ -1,0 +1,6 @@
+{
+  "name": "TENANG ADA BAYU — AI Company Command Center",
+  "description": "Interactive 3D Virtual Office and Multi-Agent AI Company Command Center led by CEO Bayu Rizki Maulana with eight specialized AI executives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
